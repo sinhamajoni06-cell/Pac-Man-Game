@@ -200,3 +200,9 @@ Pacman-project/
         └── engine/
             └── PacmanMain.cpp     # main(): game loop, states (Classic and Word Finding), input, error log, fullscreen
 ```
+
+# Development Update
+
+**Today || 16/11/26**
+
+- Status: `Abended` (Temporarily) -- [L. Malakar](https://github.com/L-Malakar) 
