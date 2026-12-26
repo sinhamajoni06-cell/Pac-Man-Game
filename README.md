@@ -1,4 +1,8 @@
 # Pac-Man-Game
+
+> Farther updates on this game are done in a new repo--> [Wordman](https://github.com/L-Malakar/wordman).
+> By [L.Malakar](https://github.com/L-Malakar)
+
 The game with mixer of word finding genre!
 
 <div align="center">
